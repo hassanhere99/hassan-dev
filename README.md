@@ -2,6 +2,8 @@
 
 Personal portfolio of Muhammad Hassan, software engineer. Live site: https://hassan-dev-sage.vercel.app
 
+![Screenshot of the hassan.dev hero section](.github/screenshot.png)
+
 ## About
 
 A single-page portfolio with sections for About, Experience, Projects, Skills, Education and Contact. It is for recruiters, hiring managers and collaborators who want to see my work; the site itself has the full background.
